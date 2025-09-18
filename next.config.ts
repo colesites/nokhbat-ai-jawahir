@@ -14,6 +14,9 @@ const nextConfig: NextConfig = {
     // !! WARN !!
     ignoreBuildErrors: true,
   },
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
