@@ -37,11 +37,11 @@ export function ContactSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance">
-            Plan Your Next <span className="text-primary">Adventure</span>
+            Prepare for Your <span className="text-primary">Blessed Journey</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Ready to embark on your dream journey? Get in touch with our travel experts and let us create a personalized
-            itinerary just for you.
+            Share your Hajj or Umrah plans with our consultants. We will craft a compliant, spiritually enriching package
+            that reflects your timeline, budget, and family needs.
           </p>
         </div>
 
@@ -56,7 +56,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Visit Us</h3>
-                    <p className="text-muted-foreground">123 Travel Street, Adventure City, AC 12345</p>
+                    <p className="text-muted-foreground">Office 12, King Abdulaziz Road, Jeddah, Saudi Arabia</p>
                   </div>
                 </div>
               </CardContent>
@@ -70,7 +70,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Call Us</h3>
-                    <p className="text-muted-foreground">+1 (555) 123-4567</p>
+                    <p className="text-muted-foreground">+966 (12) 345-6789</p>
                   </div>
                 </div>
               </CardContent>
@@ -84,7 +84,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Email Us</h3>
-                    <p className="text-muted-foreground">hello@nokhbat-ai-jawahir.com</p>
+                    <p className="text-muted-foreground">pilgrims@nokhbat-ai-jawahir.com</p>
                   </div>
                 </div>
               </CardContent>
@@ -99,9 +99,11 @@ export function ContactSection() {
                   <div>
                     <h3 className="font-semibold mb-1">Office Hours</h3>
                     <p className="text-muted-foreground">
-                      Mon-Fri: 9AM-6PM
+                      Sun-Thu: 9AM-7PM AST
                       <br />
-                      Sat-Sun: 10AM-4PM
+                      Fri: Closed
+                      <br />
+                      Sat: 10AM-4PM AST
                     </p>
                   </div>
                 </div>
@@ -113,7 +115,7 @@ export function ContactSection() {
           <div className="lg:col-span-2">
             <Card>
               <CardHeader>
-                <CardTitle className="text-2xl">Get Your Free Travel Consultation</CardTitle>
+                <CardTitle className="text-2xl">Request Your Pilgrimage Consultation</CardTitle>
               </CardHeader>
               <CardContent>
                 <form onSubmit={handleSubmit} className="space-y-6">
@@ -156,20 +158,20 @@ export function ContactSection() {
                       />
                     </div>
                     <div>
-                      <Label htmlFor="destination">Preferred Destination</Label>
+                      <Label htmlFor="destination">Preferred Package</Label>
                       <Input
                         id="destination"
                         name="destination"
                         value={formData.destination}
                         onChange={handleChange}
-                        placeholder="e.g., Santorini, Bali, Swiss Alps"
+                        placeholder="e.g., Hajj Tamattu', Ramadan Umrah, Family Ziyarat"
                         className="mt-1"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <Label htmlFor="message">Tell us about your dream trip *</Label>
+                    <Label htmlFor="message">Tell us about your pilgrimage *</Label>
                     <Textarea
                       id="message"
                       name="message"
@@ -177,7 +179,7 @@ export function ContactSection() {
                       onChange={handleChange}
                       required
                       rows={4}
-                      placeholder="Share your travel preferences, budget, dates, and any special requirements..."
+                      placeholder="Share travel dates, group size, mobility considerations, and any spiritual goals..."
                       className="mt-1"
                     />
                   </div>
@@ -187,7 +189,7 @@ export function ContactSection() {
                     size="lg"
                     className="w-full bg-primary text-primary-foreground hover:bg-primary/90"
                   >
-                    Send My Travel Request
+                    Submit Pilgrim Inquiry
                   </Button>
                 </form>
               </CardContent>

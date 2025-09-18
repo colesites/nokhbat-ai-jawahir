@@ -5,57 +5,63 @@ import { MapPin, Star } from "lucide-react"
 const destinations = [
   {
     id: 1,
-    name: "Santorini, Greece",
-    description: "Stunning sunsets and white-washed buildings overlooking the Aegean Sea.",
-    image: "/santorini-sunset.png",
-    price: "From $1,299",
-    rating: 4.9,
-    duration: "7 days",
+    name: "Hajj Tamattu' Premium Package",
+    description:
+      "Comprehensive services for all rites in Mina, Arafat, and Muzdalifah with bilingual scholars and private transport.",
+    image: "/hajj-tawaf-night.jpg",
+    price: "From SAR 25,500",
+    rating: 5.0,
+    duration: "14 days",
   },
   {
     id: 2,
-    name: "Bali, Indonesia",
-    description: "Tropical paradise with lush rice terraces, ancient temples, and pristine beaches.",
-    image: "/bali-indonesia-rice-terraces-temple-tropical.jpg",
-    price: "From $899",
-    rating: 4.8,
-    duration: "10 days",
+    name: "Umrah & Madinah Retreat",
+    description:
+      "Stay steps away from the Haramain and enjoy spiritual sessions in Masjid an-Nabawi with guided ziyarat tours.",
+    image: "/madinah-green-dome.jpg",
+    price: "From SAR 8,999",
+    rating: 4.9,
+    duration: "9 days",
   },
   {
     id: 3,
-    name: "Swiss Alps",
-    description: "Majestic mountain peaks, crystal-clear lakes, and charming alpine villages.",
-    image: "/swiss-alps-mountains-snow-peaks-lake-village.jpg",
-    price: "From $1,599",
+    name: "Ramadan Umrah Nights",
+    description:
+      "Experience the last ten nights in Makkah with suhoor and iftar arrangements plus nightly qiyam programmes.",
+    image: "/ramadan-umrah-night-lights.jpg",
+    price: "From SAR 11,400",
+    rating: 5.0,
+    duration: "12 days",
+  },
+  {
+    id: 4,
+    name: "Historical Ziyarat of Makkah",
+    description:
+      "Visit Jabal al-Nour, Jabal Thawr, and significant sites from the Seerah with knowledgeable historians.",
+    image: "/makkah-historic-sites.jpg",
+    price: "From SAR 2,750",
+    rating: 4.8,
+    duration: "4 days",
+  },
+  {
+    id: 5,
+    name: "Family Umrah & Taif Getaway",
+    description:
+      "Family-friendly pacing, dedicated childcare support, and a restorative excursion to the cool mountains of Taif.",
+    image: "/taif-mountains-umrah.jpg",
+    price: "From SAR 9,750",
     rating: 4.9,
     duration: "8 days",
   },
   {
-    id: 4,
-    name: "Kyoto, Japan",
-    description: "Ancient temples, traditional gardens, and the beauty of cherry blossoms.",
-    image: "/kyoto-japan-temple-cherry-blossoms-traditional-gar.jpg",
-    price: "From $1,199",
-    rating: 4.8,
-    duration: "6 days",
-  },
-  {
-    id: 5,
-    name: "Patagonia",
-    description: "Dramatic landscapes with glaciers, mountains, and untouched wilderness.",
-    image: "/patagonia-mountains-glaciers-wilderness-dramatic-l.jpg",
-    price: "From $1,799",
-    rating: 4.9,
-    duration: "12 days",
-  },
-  {
     id: 6,
-    name: "Maldives",
-    description: "Overwater bungalows and crystal-clear waters in tropical paradise.",
-    image: "/maldives-overwater-bungalows-crystal-clear-water-t.jpg",
-    price: "From $2,299",
-    rating: 4.9,
-    duration: "5 days",
+    name: "Custom Group Pilgrimage",
+    description:
+      "Tailored itineraries for masjid, student, or corporate groups with private flights and scholar-led programming.",
+    image: "/group-pilgrims-dua.jpg",
+    price: "Tailored Quote",
+    rating: 5.0,
+    duration: "Flexible",
   },
 ]
 
@@ -65,11 +71,11 @@ export function DestinationsSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance">
-            Popular <span className="text-primary">Destinations</span>
+            Pilgrimage <span className="text-primary">Packages</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Discover our handpicked selection of the world's most breathtaking destinations, each offering unique
-            experiences and unforgettable memories.
+            Select from curated Hajj, Umrah, and ziyarat programmes that combine spiritual enrichment with exceptional
+            hospitality, all managed by our licensed team.
           </p>
         </div>
 
@@ -81,7 +87,7 @@ export function DestinationsSection() {
             >
               <div className="relative overflow-hidden">
                 <img
-                  src={destination.image || "/santorini-sunset-white-buildings-blue-sea.jpg"}
+                  src={destination.image || "/masjid-al-haram-tawaf.jpg"}
                   alt={destination.name}
                   className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
                 />
@@ -104,7 +110,7 @@ export function DestinationsSection() {
                   <span className="text-sm text-muted-foreground">{destination.duration}</span>
                 </div>
 
-                <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90">Explore Now</Button>
+                <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90">Explore Package</Button>
               </CardContent>
             </Card>
           ))}
@@ -112,10 +118,11 @@ export function DestinationsSection() {
 
         <div className="text-center mt-12">
           <Button variant="outline" size="lg" className="text-lg px-8 py-4 bg-transparent">
-            View All Destinations
+            View All Pilgrimage Options
           </Button>
         </div>
       </div>
     </section>
   )
 }
+

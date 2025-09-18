@@ -8,48 +8,48 @@ import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react"
 const testimonials = [
   {
     id: 1,
-    name: "Sarah Johnson",
-    location: "New York, USA",
+    name: "Aisha Siddiqui",
+    location: "Lagos, Nigeria",
     rating: 5,
-    text: "Nokhbat AI-Jawahir Tourism made our honeymoon in Santorini absolutely magical. Every detail was perfectly planned, and our guide Maria showed us hidden gems we never would have found on our own.",
+    text: "From the first orientation webinar to the day of Arafat, the Nokhbat team cared for us like family. Our mutawwif explained every rite with patience and constant reminders to keep our hearts focused.",
     image: "/happy-woman-traveler-smiling-portrait.jpg",
-    trip: "Santorini Honeymoon Package",
+    trip: "Hajj Tamattu' 2023",
   },
   {
     id: 2,
-    name: "Michael Chen",
-    location: "Toronto, Canada",
+    name: "Omar Rahman",
+    location: "Kuala Lumpur, Malaysia",
     rating: 5,
-    text: "The Swiss Alps adventure exceeded all expectations. The hiking trails, mountain lodges, and local cuisine were incredible. This was truly a once-in-a-lifetime experience.",
+    text: "The Umrah and Madinah retreat provided the serenity I needed. Daily reminders in Masjid an-Nabawi and the ziyarat to Uhud and Quba deepened my connection to the Seerah.",
     image: "/happy-man-hiker-mountain-portrait.jpg",
-    trip: "Swiss Alps Adventure",
+    trip: "Umrah & Madinah Retreat",
   },
   {
     id: 3,
-    name: "Emma Rodriguez",
-    location: "Madrid, Spain",
+    name: "Maryam Al-Hassan",
+    location: "London, UK",
     rating: 5,
-    text: "Bali was a dream come true! The cultural immersion, temple visits, and cooking classes gave us such an authentic experience. The team took care of everything seamlessly.",
+    text: "I travelled with my elderly parents for Ramadan Umrah. Wheelchair assistance, nutritious suhoor, and private transport between hotels and the Haram made worship effortless.",
     image: "/happy-woman-traveler-temple-background.jpg",
-    trip: "Bali Cultural Journey",
+    trip: "Ramadan Umrah Nights",
   },
   {
     id: 4,
-    name: "David Thompson",
-    location: "London, UK",
+    name: "Imran Patel",
+    location: "Johannesburg, South Africa",
     rating: 5,
-    text: "The Patagonia expedition was challenging but absolutely rewarding. Our guide was knowledgeable and the landscapes were breathtaking. Highly recommend for adventure seekers!",
+    text: "Our masjid group booked a custom package. The scholars accompanied us through Jamarat, Mina tents were immaculate, and the logistics team handled every change calmly.",
     image: "/happy-man-adventurer-mountain-gear.jpg",
-    trip: "Patagonia Expedition",
+    trip: "Custom Hajj Group",
   },
   {
     id: 5,
-    name: "Lisa Park",
-    location: "Seoul, South Korea",
+    name: "Farah Khan",
+    location: "Chicago, USA",
     rating: 5,
-    text: "Kyoto during cherry blossom season was pure magic. The traditional ryokan stay and tea ceremony were highlights. Nokhbat AI-Jawahir Tourism truly understands authentic travel experiences.",
+    text: "Nokhbat's sisters' support circle was a blessing. The spiritual journaling sessions and dua workshops helped me stay mindful throughout the journey.",
     image: "/happy-asian-woman-cherry-blossoms.jpg",
-    trip: "Kyoto Cherry Blossom Tour",
+    trip: "Sisters' Umrah Journey",
   },
 ]
 
@@ -69,11 +69,10 @@ export function TestimonialsSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance">
-            What Our <span className="text-primary">Travelers Say</span>
+            What Our <span className="text-primary">Pilgrims Say</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Don't just take our word for it. Here's what our amazing travelers have to say about their unforgettable
-            experiences with Nokhbat AI-Jawahir Tourism.
+            Hear the reflections of Hajj and Umrah pilgrims who entrusted their sacred journey to Nokhbat AI-Jawahir Tourism.
           </p>
         </div>
 
@@ -139,15 +138,15 @@ export function TestimonialsSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-border">
           <div className="text-center">
             <div className="text-4xl font-bold text-primary mb-2">4.9/5</div>
-            <div className="text-muted-foreground">Average Rating</div>
+            <div className="text-muted-foreground">Average Pilgrim Rating</div>
           </div>
           <div className="text-center">
             <div className="text-4xl font-bold text-primary mb-2">2,500+</div>
-            <div className="text-muted-foreground">Reviews</div>
+            <div className="text-muted-foreground">Verified Testimonials</div>
           </div>
           <div className="text-center">
             <div className="text-4xl font-bold text-primary mb-2">95%</div>
-            <div className="text-muted-foreground">Recommend Us</div>
+            <div className="text-muted-foreground">Recommend to Friends</div>
           </div>
         </div>
       </div>

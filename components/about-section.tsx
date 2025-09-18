@@ -3,25 +3,28 @@ import { Globe, Users, Award, Heart } from "lucide-react"
 
 const features = [
   {
-    icon: Globe,
-    title: "Global Reach",
-    description: "Access to 150+ destinations across 6 continents with local expertise and authentic experiences.",
+    icon: Award,
+    title: "Licensed Operator",
+    description:
+      "Registered with the Saudi Ministry of Hajj & Umrah and trusted by international partners for compliant services.",
   },
   {
     icon: Users,
-    title: "Expert Guides",
+    title: "Experienced Mutawwif Team",
     description:
-      "Professional local guides who know the hidden gems and can share the true culture of each destination.",
-  },
-  {
-    icon: Award,
-    title: "Award Winning",
-    description: 'Recognized as the "Best Travel Company" for three consecutive years by Travel Excellence Awards.',
+      "Arabic, English, and Urdu-speaking guides ensure every pilgrim understands each rite with confidence and ease.",
   },
   {
     icon: Heart,
-    title: "Personalized Care",
-    description: "24/7 support and customized itineraries tailored to your preferences and travel style.",
+    title: "Pastoral Support",
+    description:
+      "Dedicated brothers and sisters provide compassionate assistance for medical, mobility, and family needs.",
+  },
+  {
+    icon: Globe,
+    title: "Global Pilgrim Community",
+    description:
+      "Tailored itineraries for groups from Africa, Asia, Europe, and the Americas with region-specific departure hubs.",
   },
 ]
 
@@ -33,29 +36,29 @@ export function AboutSection() {
           {/* Content */}
           <div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-balance">
-              Your Journey Starts with <span className="text-primary">Nokhbat AI-Jawahir Tourism</span>
+              Your Pilgrimage Begins with <span className="text-primary">Nokhbat AI-Jawahir</span>
             </h2>
 
             <p className="text-lg text-muted-foreground mb-8 text-pretty">
-              For over a decade, we've been crafting extraordinary travel experiences that go beyond the ordinary. Our
-              passion for exploration and commitment to excellence has helped over 50,000 travelers discover the world's
-              most incredible destinations.
+              For more than a decade, we have guided the ummah in fulfilling the sacred call of Hajj and Umrah. Our
+              pilgrims benefit from licensed operations, seamless logistics, and a spiritual programme designed by
+              scholars and experienced mutawwifs.
             </p>
 
             <p className="text-lg text-muted-foreground mb-8 text-pretty">
-              We believe that travel is not just about visiting places—it's about creating connections, understanding
-              cultures, and making memories that last a lifetime. Every journey with us is carefully curated to ensure
-              authenticity, comfort, and adventure.
+              We manage every detail - visa processing, chartered flights, premium hotels walking distance to the
+              Haramain, and guided ziyarat tours - so you can focus entirely on worship. From pre-departure seminars to
+              on-the-ground support, we remain by your side until you return home.
             </p>
 
             <div className="grid grid-cols-2 gap-6">
               <div>
-                <div className="text-3xl font-bold text-primary mb-2">15+</div>
-                <div className="text-muted-foreground">Years Experience</div>
+                <div className="text-3xl font-bold text-primary mb-2">18+</div>
+                <div className="text-muted-foreground">Hajj Seasons Served</div>
               </div>
               <div>
                 <div className="text-3xl font-bold text-primary mb-2">98%</div>
-                <div className="text-muted-foreground">Customer Satisfaction</div>
+                <div className="text-muted-foreground">Pilgrim Satisfaction</div>
               </div>
             </div>
           </div>
@@ -63,8 +66,8 @@ export function AboutSection() {
           {/* Image */}
           <div className="relative">
             <img
-              src="/kyoto-japan-temple-cherry-blossoms-traditional-gar.jpg"
-              alt="Happy travelers exploring with guide"
+              src="/pilgrims-at-kaaba.jpg"
+              alt="Pilgrims performing tawaf around the Kaaba"
               className="rounded-2xl shadow-2xl"
             />
             <div className="absolute -bottom-6 -left-6 bg-white rounded-xl p-6 shadow-xl">
@@ -73,8 +76,8 @@ export function AboutSection() {
                   <Award className="h-6 w-6 text-primary-foreground" />
                 </div>
                 <div>
-                  <div className="font-semibold">Trusted by 50K+</div>
-                  <div className="text-sm text-muted-foreground">Happy Travelers</div>
+                  <div className="font-semibold">Trusted by 25K+</div>
+                  <div className="text-sm text-muted-foreground">Pilgrims Worldwide</div>
                 </div>
               </div>
             </div>
@@ -99,3 +102,5 @@ export function AboutSection() {
     </section>
   )
 }
+
+

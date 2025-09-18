@@ -6,55 +6,55 @@ import { Button } from "@/components/ui/button"
 const galleryImages = [
   {
     id: 1,
-    src: "/northern-lights-aurora-borealis-iceland.jpg",
-    alt: "Northern Lights in Iceland",
-    category: "Nature",
+    src: "/masjid-al-haram-tawaf.jpg",
+    alt: "Pilgrims performing tawaf at Masjid al-Haram",
+    category: "Hajj",
   },
   {
     id: 2,
-    src: "/machu-picchu-ruins.png",
-    alt: "Machu Picchu, Peru",
-    category: "Culture",
+    src: "/masjid-an-nabawi-evening.jpg",
+    alt: "Evening reflections at Masjid an-Nabawi",
+    category: "Umrah",
   },
   {
     id: 3,
-    src: "/maldives-beach-crystal-clear-water-palm-trees.jpg",
-    alt: "Maldives Beach",
-    category: "Beach",
+    src: "/pilgrims-at-muzdalifah.jpg",
+    alt: "Pilgrims making dua in Muzdalifah",
+    category: "Hajj",
   },
   {
     id: 4,
-    src: "/japanese-temple-kyoto-cherry-blossoms.jpg",
-    alt: "Temple in Kyoto",
-    category: "Culture",
+    src: "/mount-uhud-ziyarah.jpg",
+    alt: "Visiting the site of Uhud in Madinah",
+    category: "Ziyarat",
   },
   {
     id: 5,
-    src: "/african-safari-elephants-sunset-savanna.jpg",
-    alt: "African Safari",
-    category: "Wildlife",
+    src: "/safa-marwa-walkway.jpg",
+    alt: "Pilgrims walking between Safa and Marwa",
+    category: "Umrah",
   },
   {
     id: 6,
-    src: "/swiss-alps-mountain-peaks-snow-hiking.jpg",
-    alt: "Swiss Alps Hiking",
-    category: "Adventure",
+    src: "/prophets-mosque-night-prayer.jpg",
+    alt: "Late night qiyam inside Masjid an-Nabawi",
+    category: "Umrah",
   },
   {
     id: 7,
-    src: "/santorini-sunset-white-buildings-blue-sea.jpg",
-    alt: "Santorini Sunset",
-    category: "Culture",
+    src: "/medinah-date-market.jpg",
+    alt: "Pilgrims visiting Madinah's date market",
+    category: "Community",
   },
   {
     id: 8,
-    src: "/bali-indonesia-rice-terraces-temple-tropical.jpg",
-    alt: "Bali Rice Terraces",
-    category: "Nature",
+    src: "/hajj-group-orientation.jpg",
+    alt: "Pre-departure Hajj seminar with scholars",
+    category: "Community",
   },
 ]
 
-const categories = ["All", "Nature", "Culture", "Beach", "Wildlife", "Adventure"]
+const categories = ["All", "Hajj", "Umrah", "Ziyarat", "Community"]
 
 export function GallerySection() {
   const [selectedCategory, setSelectedCategory] = useState("All")
@@ -67,11 +67,11 @@ export function GallerySection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-balance">
-            Travel <span className="text-primary">Gallery</span>
+            Pilgrimage <span className="text-primary">Gallery</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Get inspired by stunning photos from our travelers around the world. Each image tells a story of adventure,
-            discovery, and unforgettable moments.
+            Glimpse the moments of devotion, brotherhood, and serenity captured throughout our Hajj, Umrah, and ziyarat
+            programmes.
           </p>
         </div>
 
@@ -99,7 +99,7 @@ export function GallerySection() {
               }`}
             >
               <img
-                src={image.src || "/santorini-sunset-white-buildings-blue-sea.jpg"}
+                src={image.src || "/masjid-al-haram-tawaf.jpg"}
                 alt={image.alt}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -116,7 +116,7 @@ export function GallerySection() {
 
         <div className="text-center mt-12">
           <Button variant="outline" size="lg" className="text-lg px-8 py-4 bg-transparent">
-            View More Photos
+            View More Pilgrimage Moments
           </Button>
         </div>
       </div>
